@@ -1,4 +1,3 @@
-# Standard Modules
 Standard modules are modules available to all the bots by default. These modules either allow you to control bots' movement, manage their inventories, connect to other bots, or access some language features like instantiating arrays and dicts.
 
 ## Lang Module
@@ -61,6 +60,9 @@ getDirection() // returns "north", "east", "south" or "west"
 // Returns a type of the block in the direction relative to the bot
 // For example, getBlock("down") will return "pumpkin" if the bot is above a pumpkin
 getBlock(direction)
+
+// Mine a block in the specified direction
+mine(direction)
 
 // Get selected slot number in the bot's inventory
 getSelectedSlot()
