@@ -2,7 +2,7 @@
 Main function is called as soon as the Bot starts.
 ```ts
 function main() {
-    print("Hello world!")
+    bot.chat("Hello world!")
 }
 ```
 <hr />
@@ -14,7 +14,7 @@ var name = "Alan"
 
 function main() {
     var greeting = "Hello "
-    print(greeting + name)
+    var sentence = greeting + name
 }
 ```
 <hr />
@@ -27,9 +27,9 @@ If the expression is false, the `else`/`else if` block will be executed if prese
 function main() {
     var foo = "bar"
     if (foo == "bar") {
-        print("foo is bar")
+        bot.chat("foo is bar")
     } else {
-        print("foo is not bar")
+        bot.chat("foo is not bar")
     }
 }
 ```
@@ -49,12 +49,12 @@ To access, or set an element in an array, use the square brackets.
 
 ```ts
 numbers[0] = 5
-print(numbers[0])
+bot.chat(numbers[0])
 ```
 
 To get the length of an array, use the `length(array)` function.
 ```ts
-print(length(numbers))
+bot.chat(length(numbers))
 ```
 <hr />
 
@@ -106,14 +106,13 @@ var z = location.z
 
 ### Importing modules
 You can import modules using the `import` keyword. To see all the modules available by default, please read this: [Standard Modules](https://github.com/alantr7/codebots/wiki/Standard-Modules)
-You can also import your own modules. *(Work in progress)*
 
 If you'd like to use a different name for an imported module, you can use the `as` keyword, like so: `import bot as b;`
 ```ts
 import bot
 
 function main() {
-    print("Moving forward.")
+    bot.chat("Moving forward.")
     bot.move("forward")
 }
 ```
