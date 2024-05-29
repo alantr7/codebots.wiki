@@ -1,4 +1,3 @@
-## Commands
 ### /codebots create
 - Creates a new bot at your location
 - Required permission: `codebots.command.create (default: OP)`
