@@ -44,6 +44,11 @@ sleep(duration)
 Bot module is a standard module and one that you will use the most often. You can import it using `import bot`, and it has the following functions:
 
 ```java
+// Prints the message in the chat
+chat(message) // message must be a string
+
+// Displays the message above the bot for "duration" (in seconds) amount of time
+setStatus(message, duration [optional]) // Duration is optional, it's 5 seconds by default
 
 // Move the bot in the specified direction
 move(direction) // direction can be: "up", "down", "forward", "back", "north", "east", "south", "west"
