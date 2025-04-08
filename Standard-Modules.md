@@ -84,3 +84,25 @@ getItemInSlot(slot)
 getSelectedItem() // i.e: "pumpkin"
 
 ```
+
+## Monitor Module
+Monitor module is a standard module and it's used for controlling monitors. It has the following functions:
+
+```java
+// Connects to the monitor. Bot must connect to a monitor before using its functions!
+connect(monitor_id) // monitor_id is displayed on monitors
+
+// Prints the message on the monitor
+print(message) // message must be a string
+
+// Prints the message on the monitor, and adds a new line
+println(message) // message 
+
+// Returns the hex value of the current text color
+getTextColor()
+
+// Sets the color of text. Color is only applied to text that comes after setting it.
+setTextColor(color) // color is a string representing a color (i.e: "black", "#f0f0f0")
+
+// Sets the color of text. Color is only applied to text that comes after setting it.
+setTextColorRGB(red, green, blue) // red, green and blue are numbers (0-255)
