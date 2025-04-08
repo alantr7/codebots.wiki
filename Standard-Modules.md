@@ -108,4 +108,4 @@ setTextColor(color) // color is a string representing a color (i.e: "black", "#f
 setTextColorRGB(red, green, blue) // red, green and blue are numbers (0-255)
 
 // Sets text alignment for entire display
-setAlignment(alignment) // alignment can be "left", "center" and "right"
+setTextAlignment(alignment) // alignment can be "left", "center" and "right"
