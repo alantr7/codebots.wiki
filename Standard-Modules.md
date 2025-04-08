@@ -106,3 +106,6 @@ setTextColor(color) // color is a string representing a color (i.e: "black", "#f
 
 // Sets the color of text. Color is only applied to text that comes after setting it.
 setTextColorRGB(red, green, blue) // red, green and blue are numbers (0-255)
+
+// Sets text alignment for entire display
+setAlignment(alignment) // alignment can be "left", "center" and "right"
