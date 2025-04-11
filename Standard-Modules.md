@@ -98,6 +98,12 @@ print(message) // message must be a string
 // Prints the message on the monitor, and adds a new line
 println(message) // message 
 
+// Removes previous messages and only displays the specified message
+setText(message)
+
+// Removes all text from the monitor
+clear()
+
 // Returns the hex value of the current text color
 getTextColor()
 
