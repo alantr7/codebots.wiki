@@ -115,3 +115,18 @@ setTextColorRGB(red, green, blue) // red, green and blue are numbers (0-255)
 
 // Sets text alignment for entire display
 setTextAlignment(alignment) // alignment can be "left", "center" and "right"
+```
+
+## Redstone Module
+Redstone module is a standard module and it's used for reading redstone input and signals, and controlling redstone output. It has the following functions:
+
+```java
+// Gets redstone power value for the bots current location
+getInput()
+
+// Gets redstone signal from Redstone Transmissions located at provided coordinates
+getSignal(x, y, z) // x, y and z are numbers
+
+// Outputs redstone power at the bots current location (DOES NOT WORK YET)
+setOutput(power) // power is a number
+```
