@@ -1,17 +1,13 @@
 ## Commands
 List of available commands:
 
-#### /codebots create
-- Creates a new bot at your location
-- Required permission: `codebots.command.create (default: OP)`
+#### /codebots create_bot
+- Creates a new bot and gives you the item to place it
+- Required permission: `codebots.command.bot.create (default: OP)`
 
 #### /codebots sel
 - Select a bot that you are currently looking at
 - Required permission: `codebots.command.select (default: OP)`
-
-#### /codebots start
-- Starts the currently selected bot
-- Required permission: `codebots.command.start (default: OP)`
 
 #### /codebots stop
 - Stops the currently selected bot
@@ -30,9 +26,14 @@ List of available commands:
 - Opens an inventory of the currently selected bot
 - Required permission: `codebots.command.inventory (default: OP)`
 
-#### /codebots save
-- Saves the currently selected bot
-- Required permission: `codebots.command.save (default: OP)`
+#### /codebots create_monitor <size>
+- Creates a new monitor and gives you the item to place it
+- Valid arguments for size: `2x1`, `3x2`, `4x3`
+- Required permission: `codebots.command.monitor.create (default: OP)`
+
+#### /codebots create_transmitter
+- Get a redstone transmitter item
+- Required permission: `codebots.command.transmitter.create (default: OP)`
 
 #### /codebots delete
 - Deletes a currently selected bot
